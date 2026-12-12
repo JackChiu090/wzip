@@ -1,26 +1,17 @@
-
+[Rule]
 # 猫字幕
-DOMAIN-SUFFIX,abscloud.org,REJECT
-DOMAIN-SUFFIX,authoritativepaulbasic.com,REJECT
-DOMAIN-SUFFIX,nidehetaira.com,REJECT
-DOMAIN-SUFFIX,perfops.net,REJECT
-DOMAIN-SUFFIX,gomakego.com,REJECT
-DOMAIN-SUFFIX,adukwai.com,REJECT
-DOMAIN-SUFFIX,abscloud.org,REJECT
 DOMAIN-SUFFIX,themoneytizer.com,REJECT
 DOMAIN-SUFFIX,araplhn.org,REJECT
 DOMAIN-SUFFIX,hooliredir.com,REJECT
+DOMAIN-SUFFIX,gomakego.com,REJECT
 DOMAIN-SUFFIX,quicktoolera.com,REJECT
 DOMAIN-SUFFIX,linkporter.cc,REJECT
 DOMAIN-SUFFIX,22ehvej.top,REJECT
 DOMAIN-SUFFIX,savantwaxwing.cyou,REJECT
-DOMAIN-SUFFIX,pubmatic.com,REJECT
-DOMAIN-SUFFIX,rubiconproject.com,REJECT
-DOMAIN-SUFFIX,appnexus.com,REJECT
-DOMAIN-SUFFIX,openx.com,REJECT
-DOMAIN-SUFFIX,amazon-adsystem.com,REJECT
-DOMAIN-SUFFIX,criteo.com,REJECT
-DOMAIN-SUFFIX,taboola.com,REJECT
+DOMAIN-SUFFIX,authoritativepaulbasic.com,REJECT
+DOMAIN-SUFFIX,abscloud.org,REJECT
+DOMAIN-SUFFIX,nidehetaira.com,REJECT
+
 # bt4gprx
 DOMAIN-SUFFIX,straitsveiler.com,REJECT
 DOMAIN-SUFFIX,cloudfront.net,REJECT
