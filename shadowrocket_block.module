@@ -16,7 +16,12 @@ DOMAIN-SUFFIX,nidehetaira.com,REJECT
 DOMAIN-SUFFIX,straitsveiler.com,REJECT
 DOMAIN-SUFFIX,cloudfront.net,REJECT
 # =======apple推送=====
+# Apple Account
+DOMAIN,identity.apple.com,PROXY
+DOMAIN,account.apple.com,PROXY
+DOMAIN,appleid.cdn-apple.com,PROXY
 
+# Apple Push Notification Service
 DOMAIN-SUFFIX,push.apple.com,PROXY
 DOMAIN-SUFFIX,akadns.net,PROXY
 DOMAIN-KEYWORD,apple.com.edgekey.net,PROXY
