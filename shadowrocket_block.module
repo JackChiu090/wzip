@@ -22,7 +22,7 @@ DOMAIN,account.apple.com,PROXY
 DOMAIN,appleid.cdn-apple.com,PROXY
 
 # Apple Push Notification Service
-DOMAIN,identity.apple.com
+DOMAIN,identity.apple.com,PROXY
 DOMAIN-SUFFIX,push.apple.com,PROXY
 DOMAIN-SUFFIX,akadns.net,PROXY
 DOMAIN-KEYWORD,apple.com.edgekey.net,PROXY
